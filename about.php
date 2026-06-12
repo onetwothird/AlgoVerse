@@ -18,7 +18,6 @@
 
 <body>
     <section class="sub-header">
-        <!-- Navigation Bar -->
         <nav>
             <a href="index.php"> <img src="images/logo.png" alt="Logo" style="width: 50px; height: 50px; vertical-align: middle; margin-right: 8px;">
                 AlgoVerse
